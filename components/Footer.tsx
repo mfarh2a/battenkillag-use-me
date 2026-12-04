@@ -12,18 +12,11 @@ export default function Footer() {
           <div>
             <h3>Pages</h3>
             <ul className="footer-links">
-              {nav.filter((item) => item.href !== "/plan-your-season").map((item) => (
+              {nav.map((item) => (
                 <li key={item.href}><Link href={item.href}>{item.label}</Link></li>
               ))}
               <li><Link href="/partners">Become a partner</Link></li>
               <li><Link href="/login">Customer login</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Free tools</h3>
-            <ul className="footer-links">
-              <li><Link href="/plan-your-season">Season planner</Link></li>
-              <li><Link href="/h-2a-audit-checklist">Audit checklist</Link></li>
             </ul>
           </div>
           <div>

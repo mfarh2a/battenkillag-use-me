@@ -4,9 +4,6 @@ import { notFound } from "next/navigation";
 import { categories, site } from "@/lib/site";
 import { getAllArticles, getArticle } from "@/lib/articles";
 import JsonLd, { faqSchema } from "@/components/JsonLd";
-import ChecklistForm from "@/components/ChecklistForm";
-
-const FORM_MARKER = /<p>\s*\[\[checklist-form\]\]\s*<\/p>/;
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -95,26 +92,7 @@ export default async function ArticlePage({ params }: Props) {
                 Last reviewed {formatDate(a.updated)} · {a.readingMinutes} min read
               </p>
             </header>
-            {FORM_MARKER.test(a.html) ? (
-              (() => {
-                const [before, after] = a.html.split(FORM_MARKER);
-                return (
-                  <>
-                    <div className="markdown article-body prose" dangerouslySetInnerHTML={{ __html: before }} />
-                    <div className="lead-box prose" id="checklist">
-                      <div className="stack">
-                        <h2 className="lead-title">Get the checklist by email</h2>
-                        <p className="muted">Enter your name and email and we will send you the Excel template.</p>
-                      </div>
-                      <ChecklistForm />
-                    </div>
-                    <div className="markdown article-body prose" dangerouslySetInnerHTML={{ __html: after }} />
-                  </>
-                );
-              })()
-            ) : (
-              <div className="markdown article-body prose" dangerouslySetInnerHTML={{ __html: a.html }} />
-            )}
+            <div className="markdown article-body prose" dangerouslySetInnerHTML={{ __html: a.html }} />
 
             {a.faqs.length > 0 && (
               <section className="stack prose">

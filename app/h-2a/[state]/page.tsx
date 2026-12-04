@@ -91,7 +91,6 @@ export default async function StatePage({ params }: Props) {
               file your job order about 75 days ahead, and expect the Department of Labor&apos;s decision about 30 days before your crew arrives.
             </p>
             {s.crops.length > 0 && <p>Farms filing their own H-2A in {s.name} most often grow <strong>{listJoin(s.crops)}</strong>.</p>}
-            <p><Link href={`/plan-your-season?state=${s.slug}`} className="btn btn-primary">Plan your {s.name} season</Link></p>
           </div>
           <figure className="chart-figure">
           <div className="month-bars" role="img" aria-label={`Start months in ${s.name}: busiest are ${listJoin(s.topMonths)}`}>
@@ -204,7 +203,6 @@ export default async function StatePage({ params }: Props) {
           </div>
           <div className="btn-row">
             <Link href="/contact" className="btn btn-primary">Request a quote</Link>
-            <Link href={`/plan-your-season?state=${s.slug}`} className="btn btn-ghost">Plan your season</Link>
           </div>
         </div>
       </section>

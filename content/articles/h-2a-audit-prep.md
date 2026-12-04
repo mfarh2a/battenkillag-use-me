@@ -1,9 +1,9 @@
 ---
-title: "Preparing for an H-2A Audit: Free Checklist Template"
-description: "The two kinds of H-2A audits, their deadlines, where farms slip up, and a free Excel checklist of the records DOL can request."
+title: "Preparing for an H-2A Audit"
+description: "The two kinds of H-2A audits, their deadlines and where farms slip up."
 category: compliance
 date: "2026-10-13"
-keywords: ["H-2A audit checklist", "H-2A audit checklist template", "H-2A audit", "H-2A compliance audit", "DOL H-2A audit letter", "Wage and Hour H-2A investigation", "H-2A debarment"]
+keywords: ["H-2A audit", "H-2A compliance audit", "DOL H-2A audit letter", "Wage and Hour H-2A investigation", "H-2A debarment"]
 faqs:
   - q: "How long do I have to respond to an H-2A audit letter?"
     a: "The audit letter sets a due date no more than 30 calendar days after it is issued. Failing to fully respond can lead to revocation of your certification or being barred from the program."
@@ -29,19 +29,6 @@ Most farms never get audited, but those that do usually find something wrong. Th
 - terminations without timely notice to DOL and DHS
 - late or missing travel reimbursements
 - no record of how U.S. applicants were handled
-
-## Get the free audit-ready checklist
-
-DOL can ask for a long list of records, and most farms do not know what is on it until an audit letter arrives. Our free Excel checklist lays it all out so you can get organized before anyone asks. Inside:
-
-- **32 records to keep ready for DOL**, grouped by application and recruitment, housing and insurance, contracts and travel, hours and pay, departures, and audit letters
-- **The regulation behind each record**, so you know why it matters
-- **A progress tracker** that shows how ready you are at a glance
-- **A recruitment tracker** for logging U.S. applicants and keeping your recruitment report current
-- **A worker departures log** for abandonments and terminations
-- **A record-keeping date calculator** showing how long to keep everything ([at least 3 years from your certification date](https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-B/section-655.167))
-
-[[checklist-form]]
 
 **Already a Battenkill Ag customer?** When we work with customers, we help them stay on top of documents, deadlines, billing and more, so an audit response starts from a complete folder.
 

@@ -10,7 +10,7 @@ Battenkill Ag provides H-2A agent services only under a separate, signed H-2A Ag
 
 ## 2. What Battenkill Ag is not
 
-Battenkill Ag is not a law firm and does not give legal advice. Battenkill Ag is not a farm labor contractor and does not recruit, hire, employ, house, transport or supervise workers. Each grower is the sole employer of its workers and is responsible for following its job order and all applicable laws. Information on this site, including guides, checklists and articles, is general information only and is not legal, tax or immigration advice.
+Battenkill Ag is not a law firm and does not give legal advice. Battenkill Ag is not a farm labor contractor and does not recruit, hire, employ, house, transport or supervise workers. Each grower is the sole employer of its workers and is responsible for following its job order and all applicable laws. Information on this site, including guides and articles, is general information only and is not legal, tax or immigration advice.
 
 ## 3. No guarantee of outcome
 
@@ -52,43 +52,39 @@ Fees for H-2A services are set out in your Agent Agreement and invoices. Invoice
 
 If you download a resource, submit the contact form or request a quote, we may send you emails, including occasional H-2A tips. You can unsubscribe at any time using the link in any email.
 
-## 10. Free resources
+## 10. Intellectual property
 
-Free tools such as the H-2A audit checklist are provided "as is" for general reference. Using them does not create an agent relationship or guarantee compliance or a successful audit.
+The Services, including site content, design, guides, logos and software, belong to Battenkill Ag or its licensors. You may use free resources for your own farm's business, but you may not resell or republish them without our written permission.
 
-## 11. Intellectual property
-
-The Services, including site content, design, checklists, guides, logos and software, belong to Battenkill Ag or its licensors. You may use free resources for your own farm's business, but you may not resell or republish them without our written permission.
-
-## 12. Third-party services
+## 11. Third-party services
 
 The Services may link to or rely on third-party services, such as government websites, payment processing, e-signature, email and text messaging providers. We are not responsible for those services or their content.
 
-## 13. Disclaimer of warranties
+## 12. Disclaimer of warranties
 
 THE SERVICES ARE PROVIDED "AS IS" AND "AS AVAILABLE." TO THE FULLEST EXTENT PERMITTED BY LAW, BATTENKILL AG DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
 
-## 14. Limitation of liability
+## 13. Limitation of liability
 
 TO THE FULLEST EXTENT PERMITTED BY LAW, BATTENKILL AG IS NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, INCLUDING LOST PROFITS, CROP LOSS OR LOST LABOR. BATTENKILL AG'S TOTAL LIABILITY ARISING FROM THE SERVICES WILL NOT EXCEED THE FEES YOU PAID TO BATTENKILL AG IN THE 12 MONTHS BEFORE THE CLAIM AROSE.
 
-## 15. Indemnification
+## 14. Indemnification
 
 You agree to defend, indemnify and hold harmless Battenkill Ag and its members, employees and contractors from claims, losses and expenses, including reasonable attorneys' fees, arising from your Customer Content, your breach of these Terms, or your obligations as an employer.
 
-## 16. Suspension and termination
+## 15. Suspension and termination
 
 We may suspend or end your access to the Services if you break these Terms or if the law requires it. You may close your account at any time by contacting us. Sections 5, 7 and 11 through 17 continue after termination.
 
-## 17. Governing law and venue
+## 16. Governing law and venue
 
 These Terms are governed by the laws of the State of Texas, without regard to its conflict-of-law rules. Any lawsuit arising from these Terms or the Services must be brought only in the state or federal courts located in Travis County, Texas, and you consent to those courts' jurisdiction.
 
-## 18. Changes to these Terms
+## 17. Changes to these Terms
 
 We may update these Terms from time to time. We will post the new version with a new effective date and, for material changes, notify account holders by email. Using the Services after changes take effect means you accept the updated Terms.
 
-## 19. Contact
+## 18. Contact
 
 Battenkill Ag Services, LLC
 sales@battenkillag.com

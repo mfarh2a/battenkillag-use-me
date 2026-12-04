@@ -8,7 +8,6 @@ Battenkill Ag Services, LLC ("Battenkill Ag," "we," "us" or "our") helps farms w
 
 **Information you give us:**
 
-- **Checklist download:** your name, email and, if you choose, your farm name.
 - **Contact form and quote requests:** your name, farm name, email, phone, state and what you tell us about your season.
 - **Customers:** account login details, business information such as farm location, crops, job details, wages, housing and payroll records, and documents you upload to the portal. These documents may include personal information about workers, such as names, dates of birth, passport details and employment records.
 - **Payments:** we accept online payments and checks. Online payments are handled by our third-party payment processor. We do not see or store your full card or bank account numbers.
@@ -21,7 +20,7 @@ Battenkill Ag Services, LLC ("Battenkill Ag," "we," "us" or "our") helps farms w
 - to prepare, file and support your H-2A applications
 - to run the customer portal, including document drop boxes, invoices and payments
 - to send invoices, payment reminders and important notices about your case, by email or text
-- to send the checklist and occasional H-2A tips (you can unsubscribe at any time)
+- to send occasional H-2A tips (you can unsubscribe at any time)
 - to keep the Services secure and prevent fraud
 - to respond to government agencies when the law requires it, such as a Department of Labor audit
 
