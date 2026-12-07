@@ -4,6 +4,7 @@ import { site } from "@/lib/site";
 import { homeFaqs } from "@/lib/home-faqs";
 import JsonLd, { faqSchema } from "@/components/JsonLd";
 import SeasonTimeline from "@/components/SeasonTimeline";
+import Photo from "@/components/Photo";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
@@ -31,10 +32,25 @@ export default function Home() {
               ))}
             </h1>
             <p className="subline">{site.subline}</p>
+            <p className="lead">Job order, DOL application and USCIS petition, filed for you.</p>
           </div>
           <div id="quote">
             <ContactForm heading="Request a quote" />
           </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap split">
+          <div className="stack prose">
+            <p className="eyebrow">Who we are</p>
+            <h2>We come from farming</h2>
+            <p className="muted">
+              Our team comes from families that have farmed in upstate New York for generations along the Battenkill River, and we have worked with employers across the U.S. to grow one of the largest H-2A agencies in the country.
+            </p>
+            <p><Link href="/why-battenkill">Why Battenkill</Link></p>
+          </div>
+          <Photo name="battenkillRiver" className="photo-card" />
         </div>
       </section>
 

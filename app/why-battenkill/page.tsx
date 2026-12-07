@@ -16,7 +16,7 @@ const beliefs = [
   },
   {
     title: "Transparent pricing",
-    body: "You know what you'll pay before the season starts, with no surprises along the way. Good service and a fair price go together here.",
+    body: "You know what you'll pay before the season starts, with no surprises along the way.",
   },
   {
     title: "You always know who to call",
@@ -39,8 +39,8 @@ export default function WhyBattenkill() {
           </div>
           <div className="split-body">
           <p className="muted">
-            Family farms run on people: the crew that comes back each season and knows the work. H-2A makes that crew
-            possible. Battenkill Ag exists to give farming families reliable, exceptional H-2A service at a fair price, with a
+            Farms run on people: the crew that comes back each season and knows the work. H-2A makes that crew
+            possible. Battenkill Ag exists to give small to mid-sized agricultural employers reliable, exceptional H-2A service, with a
             dedicated team by their side all season.
           </p>
           </div>
@@ -97,7 +97,7 @@ export default function WhyBattenkill() {
         <div className="wrap stack-lg">
           <div className="stack prose">
             <h2>Let&apos;s plan your next season</h2>
-            <p>Tell us your start date and how many workers you need, and we will send a quote.</p>
+            <p>Send us your details and we will follow up with a quote.</p>
           </div>
           <div className="btn-row">
             <Link href="/contact" className="btn btn-primary">Request a quote</Link>

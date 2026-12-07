@@ -69,6 +69,7 @@ export default function ContactForm({ heading }: { heading?: string }) {
           {status.kind === "sending" ? "Sending..." : "Request a quote"}
         </button>
       </div>
+      <p className="quote-alt">We reply within one business day.</p>
       <p className="quote-alt">
         Call or Text <a href={`tel:${site.phone}`}>{site.phone}</a>
       </p>

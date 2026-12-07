@@ -9,7 +9,7 @@ export const homeFaqs = [
   },
   {
     q: "How much does it cost?",
-    a: "Battenkill Ag provides reliable, exceptional service for small to mid-sized agricultural employers, with transparent pricing quoted up front. Tell us your start date and how many workers you need, and we will send a quote for your farm.",
+    a: "Battenkill Ag provides reliable, exceptional service for small to mid-sized agricultural employers, with transparent pricing quoted up front. Send us a quote request and we will follow up about your season.",
   },
   {
     q: "Can I bring back the same workers each year?",

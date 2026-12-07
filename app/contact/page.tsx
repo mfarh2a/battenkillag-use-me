@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Battenkill Ag for an H-2A Quote",
-  description: "Tell us your start date and how many workers you need. Battenkill Ag will send an H-2A quote for your farm.",
+  description: "Send us your details and Battenkill Ag will follow up with an H-2A quote for your farm.",
   alternates: { canonical: "/contact" },
 };
 
