@@ -43,10 +43,9 @@ export default function Home() {
       <section className="section">
         <div className="wrap split">
           <div className="stack prose">
-            <p className="eyebrow">Who we are</p>
-            <h2>We come from farming</h2>
+            <h2>Our background</h2>
             <p className="muted">
-              Our team comes from families that have farmed in upstate New York for generations along the Battenkill River, and we have worked with employers across the U.S. to grow one of the largest H-2A agencies in the country.
+              Before starting Battenkill Ag, we spent more than five years in H-2A with one of the largest agencies in the country, filing job orders for more than 50 employers and thousands of workers each year. Our founder was also selected for the U.S. Apple Association&apos;s NextGen Fellowship, which includes hands-on advocacy for U.S. growers on labor policy and other issues.
             </p>
             <p><Link href="/why-battenkill" className="btn btn-primary">Why Battenkill</Link></p>
           </div>

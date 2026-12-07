@@ -55,7 +55,7 @@ export default function WhyBattenkill() {
             <p className="eyebrow">About us</p>
             <h2>Who we are</h2>
             <p className="muted">
-              Our team comes from families that have farmed in upstate New York for generations along the Battenkill River, and we have worked with employers across the U.S. to grow one of the largest H-2A agencies in the country.
+              Our team comes from families that have farmed in upstate New York for generations along the Battenkill River. Before starting Battenkill Ag, we spent more than five years in H-2A with one of the largest agencies in the country, filing job orders for more than 50 employers and thousands of workers each year. Our founder was also selected for the U.S. Apple Association&apos;s NextGen Fellowship, which includes hands-on advocacy for U.S. growers on labor policy and other issues.
             </p>
           </div>
           <Photo name="battenkillRiver" className="photo-card" />
