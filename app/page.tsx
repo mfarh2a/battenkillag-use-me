@@ -18,7 +18,7 @@ export default function Home() {
         <div className="wrap hero-grid">
           <div className="stack-lg">
             <h1>Your partner from filing to harvest</h1>
-            <p className="subline">You run the farm. We file your <span className="nowrap">H-2A</span> job order, DOL application and USCIS petition, and a dedicated team member stays with your operation all season.</p>
+            <p className="subline">We file your <span className="nowrap">H-2A</span> job order, DOL application and USCIS petition. A dedicated team member supports your operation all season.</p>
           </div>
           <div id="quote">
             <ContactForm heading="Request a quote" />
