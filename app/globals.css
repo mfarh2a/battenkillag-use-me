@@ -627,3 +627,4 @@ textarea { min-height: 8rem; resize: vertical; }
 .band p { font-size: var(--step-1); }
 .cta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
 @media (max-width: 820px) { .band { grid-template-columns: 1fr; } }
+.hero-full .stack-lg > .subline { font-family: var(--font-body); font-size: var(--step-1); line-height: 1.55; max-width: 34rem; }

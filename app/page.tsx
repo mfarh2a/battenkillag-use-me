@@ -17,8 +17,8 @@ export default function Home() {
         <Photo name="battenkillRiver" className="hero-bg" priority sizes="100vw" />
         <div className="wrap hero-grid">
           <div className="stack-lg">
-            <h1>Reliable <span className="nowrap">H-2A</span> service</h1>
-            <p className="subline">{site.subline}</p>
+            <h1>Your partner from first filing to final harvest</h1>
+            <p className="subline">You run the farm. We file your <span className="nowrap">H-2A</span> job order, DOL application and USCIS petition, and a dedicated team member stays with your small or mid-sized operation all season.</p>
           </div>
           <div id="quote">
             <ContactForm heading="Request a quote" />
@@ -28,10 +28,6 @@ export default function Home() {
 
       <section className="section">
         <div className="wrap stack-lg">
-          <div className="band">
-            <h2>What we do</h2>
-            <p className="intro">Job order, DOL application and USCIS petition, filed for you. We help small to mid-sized agricultural employers from planning to the end of the season.</p>
-          </div>
           <div className="band">
             <h2>Our background</h2>
             <div className="stack-lg">
