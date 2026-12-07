@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = getState(state);
   if (!s) return {};
   const title = `H-2A Agent for ${s.name} Farms`;
-  const description = `H-2A help for ${s.name} growers: when crews start, what farms grow, wages offered and how Battenkill Ag files your job order, DOL application and USCIS petition.`;
+  const description = `H-2A help for ${s.name} growers: start months, crops, wage rates and how we file your job order, DOL application and USCIS petition.`;
   return {
     title,
     description,

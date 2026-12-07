@@ -3,9 +3,9 @@ import Link from "next/link";
 import Photo from "@/components/Photo";
 
 export const metadata: Metadata = {
-  title: "Why Battenkill Ag: H-2A Built for Small to Mid-Sized Agricultural Employers",
+  title: "Why Battenkill Ag",
   description:
-    "Battenkill Ag exists so small to mid-sized agricultural employers get dependable, exceptional H-2A service and a dedicated team member who knows their farm.",
+    "Dependable H-2A service for small to mid-sized agricultural employers, with a dedicated team member who knows your operation.",
   alternates: { canonical: "/why-battenkill" },
 };
 

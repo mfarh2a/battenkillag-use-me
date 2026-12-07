@@ -5,13 +5,13 @@ import { getAllArticles } from "@/lib/articles";
 import JsonLd from "@/components/JsonLd";
 
 const description =
-  "Free H-2A guides for farms: timeline, costs, AEWR, the three-fourths guarantee, housing, travel reimbursement, pay records, audits and more. Written in straightforward terms.";
+  "Free H-2A guides on timelines, costs, wage rates, housing, travel reimbursement, pay records, audits and more.";
 
 export const metadata: Metadata = {
-  title: "H-2A Resources and Compliance Guides",
+  title: "H-2A Guides and Resources",
   description,
   alternates: { canonical: "/resources" },
-  openGraph: { title: `H-2A Resources and Compliance Guides | ${site.name}`, description, url: "/resources", images: ["/opengraph-image"] },
+  openGraph: { title: `H-2A Guides and Resources | ${site.name}`, description, url: "/resources", images: ["/opengraph-image"] },
 };
 
 export default async function Resources() {

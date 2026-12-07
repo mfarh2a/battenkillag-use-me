@@ -1,5 +1,6 @@
 ---
 title: "H-2A Pay Statements and Payroll Records: A Checklist"
+seoTitle: "H-2A Pay Stub and Payroll Checklist"
 description: "Every item an H-2A pay statement must show, the daily records you must keep, how often to pay, and how long to keep it all."
 category: compliance
 date: "2026-10-13"

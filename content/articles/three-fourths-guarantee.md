@@ -1,5 +1,6 @@
 ---
 title: "The H-2A Three-Fourths Guarantee, Explained With an Example"
+seoTitle: "The H-2A Three-Fourths Guarantee"
 description: "How to calculate the three-fourths hours guarantee, which hours count, the exceptions, and the records you need to prove it."
 category: wages-pay
 date: "2026-10-13"

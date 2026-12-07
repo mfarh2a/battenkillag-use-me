@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!a) return {};
   const url = `/resources/${a.slug}`;
   return {
-    title: a.title,
+    title: a.seoTitle,
     description: a.description,
     keywords: a.keywords,
     alternates: { canonical: url },

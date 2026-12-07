@@ -5,7 +5,7 @@ import Photo from "@/components/Photo";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: { absolute: `${site.name} | Reliable H-2A Service for Small to Mid-Sized Agricultural Employers` },
+  title: { absolute: `${site.name} | H-2A Agency for Agricultural Employers` },
   description: site.description,
   alternates: { canonical: "/" },
 };

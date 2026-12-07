@@ -3,7 +3,7 @@ import ContactForm from "@/components/ContactForm";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact Battenkill Ag for an H-2A Quote",
+  title: "Request an H-2A Quote",
   description: "Send us your details and Battenkill Ag will follow up with an H-2A quote for your farm.",
   alternates: { canonical: "/contact" },
 };

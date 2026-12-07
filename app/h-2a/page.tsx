@@ -4,7 +4,7 @@ import { states } from "@/lib/states";
 
 export const metadata: Metadata = {
   title: "H-2A by State",
-  description: "H-2A help for farms in every state Battenkill Ag serves: start months, crops, 2026-2027 AEWR rates and how the filing works in your state.",
+  description: "H-2A by state: typical start months, crops, 2026-2027 AEWR wage rates and how filing works where you farm.",
   alternates: { canonical: "/h-2a" },
 };
 

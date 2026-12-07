@@ -1,5 +1,6 @@
 ---
 title: "H-2A Timeline: When to File for Your Season"
+seoTitle: "H-2A Timeline: When to File"
 description: "The key H-2A deadlines, counted back from your start date, and why smaller employers should start about four months early."
 category: getting-started
 date: "2026-10-13"

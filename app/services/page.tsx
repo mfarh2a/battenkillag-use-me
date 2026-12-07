@@ -3,8 +3,8 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "H-2A Services for Small to Mid-Sized Agricultural Employers",
-  description: "Battenkill Ag handles your H-2A job order, DOL labor certification, USCIS petition and season compliance support, with optional consulate and travel coordination, with one dedicated team member for your farm.",
+  title: "H-2A Filing Services",
+  description: "Job order, DOL certification, USCIS petition and season compliance support, with optional consulate and travel coordination.",
   alternates: { canonical: "/services" },
 };
 

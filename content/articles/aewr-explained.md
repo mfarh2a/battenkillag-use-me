@@ -1,5 +1,6 @@
 ---
 title: "AEWR Explained: H-2A Wage Rates for 2026-2027"
+seoTitle: "AEWR: H-2A Wage Rates 2026-2027"
 description: "Current H-2A wage rates by state, Skill Levels I and II, the housing adjustment, the court ruling and the December 30, 2026 deadline for new rates."
 category: wages-pay
 date: "2026-11-02"

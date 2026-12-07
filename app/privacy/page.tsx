@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { renderContent } from "@/lib/markdown";
 
-export const metadata: Metadata = { title: "Privacy", alternates: { canonical: "/privacy" } };
+export const metadata: Metadata = { title: "Privacy Policy", description: "How Battenkill Ag collects, uses and protects the information you share with us.", alternates: { canonical: "/privacy" } };
 
 export default async function Privacy() {
   const html = await renderContent("privacy.md");

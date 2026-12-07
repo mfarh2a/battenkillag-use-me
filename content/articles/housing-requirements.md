@@ -1,5 +1,6 @@
 ---
 title: "H-2A Housing Requirements: What Farms Must Provide"
+seoTitle: "H-2A Housing Requirements"
 description: "Who gets free housing, which standards apply, when the inspection must happen, and how rental housing works under H-2A."
 category: housing-transport
 date: "2026-10-13"

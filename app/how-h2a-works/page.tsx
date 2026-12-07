@@ -3,8 +3,8 @@ import Link from "next/link";
 import JsonLd, { faqSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "How the H-2A Process Works, Step by Step",
-  description: "The H-2A process for farms in 7 steps: season planning, the state job order, DOL labor certification, the USCIS petition, consulate visits, travel and the season itself.",
+  title: "How the H-2A Process Works",
+  description: "The H-2A process in 7 steps, from season planning and the state job order to DOL, USCIS, consulate visits, travel and the season.",
   alternates: { canonical: "/how-h2a-works" },
 };
 

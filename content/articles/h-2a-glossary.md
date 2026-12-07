@@ -1,5 +1,6 @@
 ---
 title: "H-2A Glossary: Terms Every Farm Should Know"
+seoTitle: "H-2A Glossary of Terms"
 description: "Straightforward definitions of AEWR, date of need, job order, FLAG, notice of deficiency, corresponding worker and other H-2A terms."
 category: getting-started
 date: "2026-10-13"

@@ -1,5 +1,6 @@
 ---
 title: "When an H-2A Worker Leaves: Abandonment, Firing and Transfers"
+seoTitle: "When an H-2A Worker Leaves"
 description: "The 2-working-day notice rule, when a worker counts as having abandoned the job, what you owe, and how transfers to another employer work."
 category: workers
 date: "2026-10-13"

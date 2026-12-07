@@ -3,9 +3,9 @@ import PartnerForm from "@/components/PartnerForm";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Become a Partner | Battenkill Ag",
+  title: "Become a Partner",
   description:
-    "Battenkill Ag works with professionals across agriculture. Refer growers who need H-2A help and earn a recurring payment for as long as they stay a customer.",
+    "Refer growers who need H-2A help and earn a recurring payment for as long as they stay a Battenkill Ag customer.",
   alternates: { canonical: "/partners" },
 };
 

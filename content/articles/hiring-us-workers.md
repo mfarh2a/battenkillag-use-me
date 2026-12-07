@@ -1,5 +1,6 @@
 ---
 title: "Hiring U.S. Workers Under H-2A: Recruitment and the 50% Rule"
+seoTitle: "H-2A 50% Rule and Hiring U.S. Workers"
 description: "What H-2A requires when U.S. workers apply: positive recruitment, contacting former workers, the 50% rule, and the records that prove you followed it."
 category: compliance
 date: "2026-10-13"

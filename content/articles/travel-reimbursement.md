@@ -1,5 +1,6 @@
 ---
 title: "H-2A Travel Reimbursement and Daily Subsistence"
+seoTitle: "H-2A Travel Reimbursement"
 description: "When you reimburse inbound travel, what you owe for meals on the road, return travel at the end of the season, and daily transportation."
 category: housing-transport
 date: "2026-10-13"

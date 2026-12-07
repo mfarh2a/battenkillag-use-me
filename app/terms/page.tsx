@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { renderContent } from "@/lib/markdown";
 
-export const metadata: Metadata = { title: "Terms", alternates: { canonical: "/terms" } };
+export const metadata: Metadata = { title: "Terms of Use", description: "The terms for using the Battenkill Ag website.", alternates: { canonical: "/terms" } };
 
 export default async function Terms() {
   const html = await renderContent("terms.md");

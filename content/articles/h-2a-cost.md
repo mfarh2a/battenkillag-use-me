@@ -1,5 +1,6 @@
 ---
 title: "What Does H-2A Cost? Fees and Costs for Small Farms"
+seoTitle: "What Does H-2A Cost?"
 description: "Government filing fees, wages, housing, travel and agency fees: what a small farm should budget for an H-2A season."
 category: getting-started
 date: "2026-10-13"

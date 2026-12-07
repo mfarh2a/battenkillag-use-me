@@ -9,6 +9,7 @@ export type Faq = { q: string; a: string };
 export type ArticleMeta = {
   slug: string;
   title: string;
+  seoTitle: string;
   description: string;
   category: CategoryId;
   date: string;
@@ -27,6 +28,7 @@ function toMeta(slug: string, data: Record<string, unknown>, body: string): Arti
   return {
     slug,
     title: String(data.title),
+    seoTitle: String(data.seoTitle ?? data.title),
     description: String(data.description),
     category: data.category as CategoryId,
     date: String(data.date),
