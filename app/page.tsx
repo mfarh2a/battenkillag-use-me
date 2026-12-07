@@ -48,7 +48,7 @@ export default function Home() {
             <p className="muted">
               Our team comes from families that have farmed in upstate New York for generations along the Battenkill River, and we have worked with employers across the U.S. to grow one of the largest H-2A agencies in the country.
             </p>
-            <p><Link href="/why-battenkill">Why Battenkill</Link></p>
+            <p><Link href="/why-battenkill" className="btn btn-primary">Why Battenkill</Link></p>
           </div>
           <Photo name="battenkillRiver" className="photo-card" />
         </div>
@@ -70,7 +70,7 @@ export default function Home() {
             <p className="muted">You run the farm and stay the employer. We handle the filings, the deadlines and the back and forth with the agencies.</p>
           </div>
           <SeasonTimeline />
-          <p><Link href="/services">See everything we do, and what stays with you</Link></p>
+          <p><Link href="/services" className="btn btn-primary">See everything we do</Link></p>
         </div>
       </section>
 
