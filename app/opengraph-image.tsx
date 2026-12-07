@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFileSync } from "fs";
 import { join } from "path";
 
-export const alt = "Battenkill Ag: your partner from first filing to final harvest";
+export const alt = "Battenkill Ag: your partner from filing to harvest";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -23,7 +23,7 @@ export default function OgImage() {
         }}
       >
         <img src={logo} width={382} height={90} alt="" />
-        <div style={{ fontSize: 76, fontWeight: 700, marginTop: 24, lineHeight: 1.1 }}>Your partner from first filing to final harvest</div>
+        <div style={{ fontSize: 76, fontWeight: 700, marginTop: 24, lineHeight: 1.1 }}>Your partner from filing to harvest</div>
         <div style={{ fontSize: 34, marginTop: 28, color: "#5e5446" }}>
           H-2A filing with a dedicated team, all season.
         </div>

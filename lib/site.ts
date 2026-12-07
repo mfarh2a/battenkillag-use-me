@@ -12,7 +12,7 @@ export const site = {
   facebook: "https://www.facebook.com/battenkillag",
   email: "sales@battenkillag.com",
   mailingAddress: "[Mailing address for checks]",
-  headline: "Your partner from first filing to final harvest",
+  headline: "Your partner from filing to harvest",
   subline: "A dedicated team helping you through H-2A, all season.",
   positioning:
     "Farms run on a crew that comes back season after season. Battenkill Ag helps small to mid-sized agricultural employers file for H-2A contracts, with exceptional customer service and transparent pricing.",

@@ -17,7 +17,7 @@ export default function Home() {
         <Photo name="battenkillRiver" className="hero-bg" priority sizes="100vw" />
         <div className="wrap hero-grid">
           <div className="stack-lg">
-            <h1>Your partner from first filing to final harvest</h1>
+            <h1>Your partner from filing to harvest</h1>
             <p className="subline">You run the farm. We file your <span className="nowrap">H-2A</span> job order, DOL application and USCIS petition, and a dedicated team member stays with your operation all season.</p>
           </div>
           <div id="quote">
