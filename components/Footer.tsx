@@ -41,7 +41,7 @@ export default function Footer() {
           </div>
         </div>
         <p className="footer-small">
-          © {site.legalName}. <Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link>
+          © 2026 {site.legalName}. <Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link>
         </p>
       </div>
     </footer>
