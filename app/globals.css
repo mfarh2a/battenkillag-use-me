@@ -614,3 +614,14 @@ textarea { min-height: 8rem; resize: vertical; }
 .quote-form .btn { width: 100%; }
 #quote { scroll-margin-top: 6rem; }
 .quote-alt { margin: 0; text-align: center; color: var(--muted); }
+
+/* Full-width photo hero */
+.hero-full { position: relative; padding-block: 4rem; isolation: isolate; }
+.hero-full .hero-bg { position: absolute; inset: 0; z-index: -2; }
+.hero-full::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(27, 48, 65, 0.55); }
+.hero-full h1, .hero-full .stack-lg > .subline { color: #fff; }
+.centered { align-items: center; text-align: center; }
+.centered > * { max-width: 46rem; }
+.centered .btn-row { justify-content: center; }
+.intro { font-size: var(--step-1); }
+.hero-full .stack-lg > .subline { font-size: var(--step-2); font-family: var(--font-display); }
