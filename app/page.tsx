@@ -27,25 +27,30 @@ export default function Home() {
       </section>
 
       <section className="section">
-        <div className="wrap stack-lg centered">
-          <p className="intro">Job order, DOL application and USCIS petition, filed for you. We help small to mid-sized agricultural employers from planning to the end of the season.</p>
-          <h2>Our background</h2>
-          <p className="muted">
+        <div className="wrap stack-lg">
+          <div className="band">
+            <h2>What we do</h2>
+            <p className="intro">Job order, DOL application and USCIS petition, filed for you. We help small to mid-sized agricultural employers from planning to the end of the season.</p>
+          </div>
+          <div className="band">
+            <h2>Our background</h2>
+            <div className="stack-lg">
+              <p className="muted">
               Before starting Battenkill Ag, we spent more than five years in H-2A with one of the largest agencies in the country, filing job orders for more than 50 employers and thousands of workers each year. Our founder was also selected for the U.S. Apple Association&apos;s NextGen Fellowship, which includes hands-on advocacy for U.S. growers on labor policy and other issues.
             </p>
-          <div className="btn-row">
-            <Link href="/services" className="btn btn-primary">See our services</Link>
-            <Link href="/why-battenkill" className="btn btn-primary">Why Battenkill</Link>
+              <div className="btn-row">
+                <Link href="/services" className="btn btn-primary">See our services</Link>
+                <Link href="/why-battenkill" className="btn btn-primary">Why Battenkill</Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <section className="section cta-band">
-        <div className="wrap stack-lg centered">
+        <div className="wrap cta-row">
           <h2>Ready to plan your season?</h2>
-          <div className="btn-row">
-            <a href="#quote" className="btn btn-primary">Request a quote</a>
-          </div>
+          <a href="#quote" className="btn btn-primary">Request a quote</a>
         </div>
       </section>
     </>

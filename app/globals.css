@@ -620,8 +620,10 @@ textarea { min-height: 8rem; resize: vertical; }
 .hero-full .hero-bg { position: absolute; inset: 0; z-index: -2; }
 .hero-full::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(27, 48, 65, 0.55); }
 .hero-full h1, .hero-full .stack-lg > .subline { color: #fff; }
-.centered { align-items: center; text-align: center; }
-.centered > * { max-width: 46rem; }
-.centered .btn-row { justify-content: center; }
 .intro { font-size: var(--step-1); }
 .hero-full .stack-lg > .subline { font-size: var(--step-2); font-family: var(--font-display); }
+.band { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 3rem; align-items: start; border-top: 1px solid var(--line); padding-top: 2rem; }
+.band h2, .band p, .cta-row h2 { margin: 0; }
+.band p { font-size: var(--step-1); }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+@media (max-width: 820px) { .band { grid-template-columns: 1fr; } }
