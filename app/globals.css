@@ -1,7 +1,7 @@
 /* Layout idea: a pasture under open sky. Sky blue washes the top of the page, a red-roof terracotta carries the
    buttons, pasture olive marks highlights, and saddle brown grounds the bands and footer.
    Palette adapted from Max's reference (#5d421f, #d56e4d, #9cbfdc, #a0a824, #7ca4cc), darkened where text must stay readable.
-   Slab-serif headings (Bitter) feel sturdy and agricultural; Source Sans 3 keeps body text easy to read. */
+   Serif headings (Source Serif 4) read as established; Source Sans 3 keeps body text easy to read. */
 :root {
   --ink: #3b2a16;          /* deep saddle brown for text */
   --field: #b8553a;        /* red-roof terracotta, darkened for white button text */
@@ -20,7 +20,7 @@
   --line: #e6e1d6;
   --muted: #5e5446;
 
-  --font-display: "Bitter", Georgia, "Times New Roman", serif;
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
 
   --step--1: 0.9rem;
