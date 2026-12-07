@@ -86,7 +86,7 @@ export default async function ArticlePage({ params }: Props) {
               <span aria-hidden="true">/</span> <Link href={`/resources#${a.category}`}>{cat?.label}</Link>
             </nav>
             <header className="stack prose">
-              <h1>{a.title}</h1>
+              <h1>{a.title.split("H-2A").map((part, i) => (<span key={i}>{i > 0 && <span className="nowrap">H-2A</span>}{part}</span>))}</h1>
               <p className="lead muted">{a.description}</p>
               <p className="article-meta">
                 Last reviewed {formatDate(a.updated)} · {a.readingMinutes} min read

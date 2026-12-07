@@ -96,7 +96,7 @@ export default function Services() {
         <div className="wrap">
           <div className="card stack prose">
             <h2 style={{ fontSize: "var(--step-2)" }}>Pricing</h2>
-            <p>We provide reliable, exceptional service for the agricultural employers we work with, with transparent pricing quoted up front. Tell us your start date and crew size, and we will send a quote for your farm.</p>
+            <p>We provide reliable, exceptional service for the agricultural employers we work with, with transparent pricing quoted up front. Send us your details and we will follow up with a quote.</p>
             <p><Link href="/contact" className="btn btn-primary">Request a quote</Link></p>
           </div>
         </div>

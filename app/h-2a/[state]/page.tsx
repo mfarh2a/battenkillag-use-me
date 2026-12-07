@@ -199,7 +199,7 @@ export default async function StatePage({ params }: Props) {
         <div className="wrap stack-lg">
           <div className="stack prose">
             <h2>Planning a {peak} start in {s.name}?</h2>
-            <p>Start about four months before you need your crew. Tell us your start date and how many workers you need, and we will send you a quote.</p>
+            <p>Start about four months before you need your crew. Send us your details and we will follow up with a quote.</p>
           </div>
           <div className="btn-row">
             <Link href="/contact" className="btn btn-primary">Request a quote</Link>

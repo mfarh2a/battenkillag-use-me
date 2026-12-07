@@ -6,8 +6,8 @@ export const metadata: Metadata = { title: "Customer login", robots: { index: fa
 export default function Login() {
   return (
     <section className="section">
-      <div className="wrap" style={{ maxWidth: "28rem" }}>
-        <div className="stack-lg">
+      <div className="wrap">
+        <div className="stack-lg" style={{ maxWidth: "28rem" }}>
           <div className="stack">
             <p className="eyebrow">Customer portal</p>
             <h1>Customer login</h1>
