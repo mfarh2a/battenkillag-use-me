@@ -607,3 +607,10 @@ textarea { min-height: 8rem; resize: vertical; }
 .rule-link { color: inherit; text-decoration: underline; text-decoration-style: dotted; text-decoration-color: var(--muted, #8a8172); text-underline-offset: 3px; }
 .rule-link:hover { color: var(--field, inherit); text-decoration-style: solid; }
 @media print { .rule-link { text-decoration: none; color: inherit; } .rule-link::after { content: " (" attr(data-cite) ")"; font-size: 8pt; color: #555; } }
+
+/* Quote form */
+.quote-form { display: flex; flex-direction: column; gap: 0.9rem; box-shadow: 0 18px 40px -24px rgba(59, 42, 22, 0.45); }
+.quote-title { font-size: var(--step-2); margin: 0; }
+.quote-form .btn { width: 100%; }
+#quote { scroll-margin-top: 6rem; }
+.quote-alt { margin: 0; text-align: center; color: var(--muted); }

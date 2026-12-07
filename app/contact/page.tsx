@@ -17,7 +17,7 @@ export default function Contact() {
             <p className="eyebrow">Contact</p>
             <h1>Request a quote</h1>
             <p className="muted" style={{ fontSize: "var(--step-1)" }}>
-              Tell us about your farm and when you need your crew. We will get back to you within one business day.
+              Send us your details. We will get back to you within one business day.
             </p>
           </div>
           <div className="card">

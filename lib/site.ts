@@ -13,7 +13,7 @@ export const site = {
   email: "sales@battenkillag.com",
   mailingAddress: "[Mailing address for checks]",
   headline: "Reliable H-2A contract services for agricultural employers",
-  subline: "A dedicated team by your side all season helping employers navigate the complexities of H-2A.",
+  subline: "A dedicated team helping you through H-2A, all season.",
   positioning:
     "Farms run on a crew that comes back season after season. Battenkill Ag helps small to mid-sized agricultural employers file for H-2A contracts, with exceptional customer service and transparent pricing.",
   description:
@@ -22,10 +22,8 @@ export const site = {
 };
 
 export const nav = [
-  { href: "/how-h2a-works", label: "How H-2A works" },
   { href: "/services", label: "Services" },
-  { href: "/why-battenkill", label: "Why Battenkill" },
-  { href: "/contact", label: "Contact" },
+  { href: "/how-h2a-works", label: "How H-2A works" },
   { href: "/resources", label: "Resources" },
 ];
 

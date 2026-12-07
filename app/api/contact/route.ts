@@ -33,8 +33,8 @@ export async function POST(req: Request) {
   const f: Record<string, string> = {};
   for (const [key, max] of Object.entries(LIMITS)) f[key] = clean(body[key], max);
 
-  if (!f.name || !f.farm || !f.phone || !f.state || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) {
-    return NextResponse.json({ error: "Please fill in your name, farm, phone, state and a valid email." }, { status: 400 });
+  if (!f.name || !f.farm || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) {
+    return NextResponse.json({ error: "Please fill in your name, company name and a valid email." }, { status: 400 });
   }
 
   await sendToCrm({
@@ -54,7 +54,7 @@ export async function POST(req: Request) {
   }
 
   const rows = [
-    ["Name", f.name], ["Farm", f.farm], ["Email", f.email], ["Phone", f.phone],
+    ["Name", f.name], ["Company", f.farm], ["Email", f.email], ["Phone", f.phone],
     ["State", f.state], ["Workers needed", f.workers], ["Start month", f.startMonth],
     ["Uses H-2A today", f.current], ["Message", f.message], ["Ad source", f.adSource],
   ];
@@ -69,7 +69,7 @@ export async function POST(req: Request) {
       from,
       to: [to],
       reply_to: f.email,
-      subject: `Quote request: ${f.farm} (${f.state})`,
+      subject: `Quote request: ${f.farm}`,
       html,
     }),
   });
