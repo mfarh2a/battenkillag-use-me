@@ -23,7 +23,7 @@ export const site = {
 
 export const nav = [
   { href: "/services", label: "Services" },
-  { href: "/why-battenkill", label: "About Us" },
+  { href: "/about-us", label: "About Us" },
   { href: "/how-h2a-works", label: "How H-2A works" },
   { href: "/resources", label: "Resources" },
 ];

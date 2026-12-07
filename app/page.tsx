@@ -36,7 +36,7 @@ export default function Home() {
             </p>
               <div className="btn-row">
                 <Link href="/services" className="btn btn-primary">See our services</Link>
-                <Link href="/why-battenkill" className="btn btn-primary">Why Battenkill</Link>
+                <Link href="/about-us" className="btn btn-primary">About us</Link>
               </div>
             </div>
           </div>

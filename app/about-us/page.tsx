@@ -3,10 +3,10 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Why Battenkill Ag",
+  title: "About Us",
   description:
     "Dependable H-2A service for small to mid-sized agricultural employers, with a dedicated team member who knows your operation.",
-  alternates: { canonical: "/why-battenkill" },
+  alternates: { canonical: "/about-us" },
 };
 
 const beliefs = [
@@ -28,7 +28,7 @@ const beliefs = [
   },
 ];
 
-export default function WhyBattenkill() {
+export default function AboutUs() {
   return (
     <>
       <section className="section section-alt">
