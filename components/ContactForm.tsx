@@ -70,7 +70,7 @@ export default function ContactForm({ heading }: { heading?: string }) {
         </button>
       </div>
       <p className="quote-alt">
-        Or call or text <a href={`tel:${site.phone}`}>{site.phone}</a>
+        Call or Text <a href={`tel:${site.phone}`}>{site.phone}</a>
       </p>
     </form>
   );
