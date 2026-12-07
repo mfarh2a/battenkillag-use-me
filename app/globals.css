@@ -631,3 +631,5 @@ textarea { min-height: 8rem; resize: vertical; }
 .article-body input[type="checkbox"] { width: auto; flex: none; }
 .article-body li:has(> input[type="checkbox"]) { display: block; position: relative; padding-left: 1.7rem; }
 .article-body li > input[type="checkbox"] { position: absolute; left: 0; top: 0.35em; }
+
+@media (max-width: 820px) { .founder-photo { order: -1; } }

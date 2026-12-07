@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import Photo from "@/components/Photo";
 
 export const metadata: Metadata = {
   title: "Why Battenkill Ag",
@@ -32,35 +31,17 @@ const beliefs = [
 export default function WhyBattenkill() {
   return (
     <>
-      <section className="hero">
-        <div className="wrap split-head">
-          <div className="split-title">
-            <p className="eyebrow">Why Battenkill</p>
-            <h1>Why we exist</h1>
-          </div>
-          <div className="split-body">
-          <p className="muted">
-            Farms run on people: the crew that comes back each season and knows the work. H-2A makes that crew
-            possible. Battenkill Ag exists to give small to mid-sized agricultural employers reliable, exceptional H-2A service, with a
-            dedicated team by their side all season.
-          </p>
-          </div>
-        </div>
-      </section>
-
-      <Photo name="valleySunrise" className="photo-band" priority sizes="100vw" />
-
       <section className="section section-alt">
         <div className="wrap split">
           <div className="stack prose">
             <p className="eyebrow">About us</p>
-            <h2>Who we are</h2>
+            <h1>Who we are</h1>
             <p className="muted">
               Our team comes from families that have farmed in upstate New York for generations along the Battenkill River. Before starting Battenkill Ag, we spent more than five years in H-2A with one of the largest agencies in the country, filing job orders for more than 50 employers and thousands of workers each year. Our founder was also selected for the U.S. Apple Association&apos;s NextGen Fellowship, which includes hands-on advocacy for U.S. growers on labor policy and other issues.
             </p>
           </div>
-          <div className="photo photo-card">
-            <Image src="/images/founder.jpg" alt="Founder of Battenkill Ag standing in a field" fill sizes="(max-width: 820px) 100vw, 50vw" style={{ objectFit: "cover" }} />
+          <div className="photo photo-card founder-photo">
+            <Image src="/images/founder.jpg" alt="Founder of Battenkill Ag standing in a field" fill priority sizes="(max-width: 820px) 100vw, 50vw" style={{ objectFit: "cover" }} />
           </div>
         </div>
       </section>
