@@ -3,6 +3,7 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 import Photo from "@/components/Photo";
 import ContactForm from "@/components/ContactForm";
+import SeasonTimeline from "@/components/SeasonTimeline";
 
 export const metadata: Metadata = {
   title: { absolute: `${site.name} | H-2A Agency for Agricultural Employers` },
@@ -28,18 +29,9 @@ export default function Home() {
 
       <section className="section">
         <div className="wrap stack-lg">
-          <div className="band">
-            <h2>Our background</h2>
-            <div className="stack-lg">
-              <p className="muted">
-              Before starting Battenkill Ag, we spent more than five years in H-2A with one of the largest agencies in the country, filing job orders for more than 50 employers and thousands of workers each year. Our founder was also selected for the U.S. Apple Association&apos;s NextGen Fellowship, which includes hands-on advocacy for U.S. growers on labor policy and other issues.
-            </p>
-              <div className="btn-row">
-                <Link href="/services" className="btn btn-primary">See our services</Link>
-                <Link href="/about-us" className="btn btn-primary">About us</Link>
-              </div>
-            </div>
-          </div>
+          <h2>Your season, step by step</h2>
+          <SeasonTimeline />
+          <p><Link href="/services" className="btn btn-primary">See our services</Link></p>
         </div>
       </section>
 
