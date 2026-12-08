@@ -94,7 +94,6 @@ const stages: Stage[] = [
     label: "Travel",
     when: "2 to 4 weeks out",
     title: "Consulate and travel",
-    optional: true,
     points: [
       "Visa appointments and travel coordinated by us with several partner companies in Mexico",
       "Updates as visas clear and your crew heads your way",
